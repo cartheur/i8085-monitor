@@ -3,7 +3,7 @@ RMFLAGS		= -f
 ASM		= a85
 RM		= rm
 
-all: 8085r1 8085r3 certek2 cpm80 cscc imsai1 mits1 mits2 mits3 sds100 sds200 tdlsmb vgzcb
+all: 8085r1 8085r3 8085r4 certek2 cpm80 cscc imsai1 mits1 mits2 mits3 rp sds100 sds200 sol201 tdlsmb vgzcb
 
 8085r1: sm8085r1
 
@@ -14,6 +14,11 @@ sm8085r1:
 
 sm8085r3:
 	$(ASM) sm8085r3.asm -o sm8085r3.hex -l sm8085r3.prn
+
+8085r4: sm8085r4
+
+sm8085r4:
+	$(ASM) sm8085r4.asm -o sm8085r4.hex -l sm8085r4.prn
 
 certek2: smcertk2
 
@@ -35,6 +40,11 @@ imsai1: smimsai1
 smimsai1:
 	$(ASM) smimsai1.asm -o smimsai1.hex -l smimsai1.prn
 
+jadebigz: smjadebz
+
+smjadebz:
+	$(ASM) smjadebz.asm -o smjadebz.hex -l smjadebz.prn
+
 mits1: smmits1
 
 smmits1:
@@ -50,6 +60,11 @@ mits3: smmits3
 smmits3:
 	$(ASM) smmits3.asm -o smmits3.hex -l smmits3.prn
 
+rp2350: smrp2350
+
+smrp2350:
+	$(ASM) smrp2350.asm -o smrp2350.hex -l smrp2350.prn
+
 sds100: smsds100
 
 smsds100:
@@ -59,6 +74,11 @@ sds200: smsds200
 
 smsds200:
 	$(ASM) smsds200.asm -o smsds200.hex -l smsds200.prn
+
+sol201: smsol201
+
+smsol201:
+	$(ASM) smsol201.asm -o smsol201.hex -l smsol201.prn
 
 tdlsmb: smtdlsmb
 

@@ -1,11 +1,13 @@
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;BVF2Z80 -- VersaFloppy II Z80 Boot Handler
+;BVF2Z8 -- VersaFloppy II 8" Z80 Boot Handler
 ;
-;This handler requires a Z80 or compatible processor.
+;This handler requires a Z80 or compatible processor. It
+;boots an 8" diskette (or 5.25" or 3.5" HD pretending to be
+;an 8" diskette). See BVF2Z5 for a 5.25" DD booter.
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;VF2Z80 -- Relocatable VersaFloppy II boot Z80 object code
+;VF2Z8 -- Relocatable VersaFloppy II boot Z80 object code
 ;
 ;The following is relocatable Z80 object code produced with
 ;TDL's ZASM, it is a bootstrap for the first drive on a
@@ -15,7 +17,7 @@
 ;and provided to Herb Johnson for distribution through his
 ;VersaFloppy II information page.
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-VF2Z80: db   3EH,  7EH, 0D3H, 063H, 021H,  00H,  00H,  3EH,  0BH, 0D3H
+VF2Z8:	db   3EH,  7EH, 0D3H, 063H, 021H,  00H,  00H,  3EH,  0BH, 0D3H
 	db   64H,  06H, 0C8H,  10H, 0FEH, 0DBH,  64H, 0CBH,  47H,  20H
 	db  0FAH,  3EH,  01H, 0D3H,  66H, 03EH,  88H, 0D3H,  64H,  01H
 	db   67H,  00H, 0EDH, 0B2H, 0EDH, 0B2H,  06H, 0C8H,  10H, 0FEH
