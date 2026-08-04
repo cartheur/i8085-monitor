@@ -3,7 +3,7 @@ RMFLAGS		= -f
 ASM		= a85
 RM		= rm
 
-all: 8085r1 8085r3 8085r4 certek2 cpm80 cscc imsai1 mits1 mits2 mits3 rp sds100 sds200 sol201 tdlsmb vgzcb
+all: 8085r1 8085r3 8085r4 certek2 cpm80 cscc imsai1 mai mits1 mits2 mits3 rp sds100 sds200 sol201 tdlsmb vgzcb
 
 8085r1: sm8085r1
 
@@ -44,6 +44,11 @@ jadebigz: smjadebz
 
 smjadebz:
 	$(ASM) smjadebz.asm -o smjadebz.hex -l smjadebz.prn
+
+mai: smmai
+
+smmai:
+	$(ASM) smmai.asm -o smmai.hex -l smmai.prn
 
 mits1: smmits1
 
